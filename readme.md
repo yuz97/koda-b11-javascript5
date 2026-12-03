@@ -11,7 +11,7 @@ COND2{"angka[i] > angkaMax"}
 RES["angkaMax = angka[i]"]
 INC["i++"]
 HASIL[/"Output angkaMax"/]
-ND@{shape : dbl-circ , label :"end"}
+END@{shape : dbl-circ , label :"end"}
 
 START --> DATA
 DATA --> INIT
