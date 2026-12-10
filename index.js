@@ -6,33 +6,42 @@
 // 2. membuat program hitung nilai,berdasarkan flowchart
 
 // 1. Nilai Max
-const angka = [10, 70, 30, 40, 80, 67, 78, 90];
-let angkaMax = angka[0];
+const nilaiMax = [10, 70, 30, 40, 80, 67, 78, 90];
+let angkaMax = nilaiMax[0];
 
-for (let i = 0; i < angka.length; i++) {
-  if (angka[i] > angkaMax) {
-    angkaMax = angka[i];
+for (let i = 0; i < nilaiMax.length; i++) {
+  if (nilaiMax[i] > angkaMax) {
+    angkaMax = nilaiMax[i];
   }
 }
 console.log(angkaMax);
 
 // 2. Nilai Min
-const angka2 = [10, 70, 30, 40, 80, 67, 78, 90];
-let angkaMin = angka2[0];
-for (let i = 0; i < angka2.length; i++) {
-  if (angka[i] < angkaMin) {
-    angkaMin = angka[i];
+const nilaiMin = [10, 70, 30, 40, 80, 67, 78, 90];
+let angkaMin = nilaiMin[0];
+for (let i = 0; i < nilaiMin.length; i++) {
+  if (nilaiMin[i] < angkaMin) {
+    angkaMin = nilaiMin[i];
   }
 }
 
 console.log(angkaMin);
 
 // 3. Nilai rata-rata
-const angka3 = [10, 70, 30, 40, 80, 67, 78, 90];
+const nilaiRataRata = [10, 70, 30, 40, 80, 67, 78, 90];
 let total = 0;
 
-for (let i = 0; i < angka3.length; i++) {
-  total = total + angka3[i];
+for (let i = 0; i < nilaiRataRata.length; i++) {
+  total = total + nilaiRataRata[i];
 }
-const res = total / angka3.length;
+const res = total / nilaiRataRata.length;
 console.log(res);
+
+const profile = {
+  fullName: "rudi",
+  skills: ["math", "finance"],
+};
+
+const { fullName } = profile;
+
+console.log(fullName);
